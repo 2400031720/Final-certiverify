@@ -1,0 +1,6 @@
+com\certiverify\certificate\model\IssuedCertificate.class
+com\certiverify\certificate\api\CertificateController.class
+com\certiverify\certificate\repo\CertificateRepository.class
+com\certiverify\certificate\security\JwtFilter.class
+com\certiverify\certificate\security\SecurityConfig.class
+com\certiverify\certificate\CertificateServiceApplication.class

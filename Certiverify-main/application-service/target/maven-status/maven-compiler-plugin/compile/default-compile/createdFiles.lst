@@ -1,0 +1,6 @@
+com\certiverify\application\repo\ApplicationRepository.class
+com\certiverify\application\api\ApplicationController.class
+com\certiverify\application\model\CertificateApplication.class
+com\certiverify\application\ApplicationServiceApplication.class
+com\certiverify\application\security\JwtFilter.class
+com\certiverify\application\security\SecurityConfig.class

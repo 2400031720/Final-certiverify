@@ -1,0 +1,4 @@
+com\certiverify\verification\repo\CertificateRepository.class
+com\certiverify\verification\api\VerificationController.class
+com\certiverify\verification\model\IssuedCertificate.class
+com\certiverify\verification\VerificationServiceApplication.class
